@@ -27,6 +27,7 @@ This section shows how to build the Smart Route Planning Agent from source and r
     ```json
     {
         "api_endpoint": "/api/v1/traffic/current/ws?images=false",
+        "http_api_endpoint": "/api/v1/traffic/current?images=false",
         "api_hosts": [
             {
                 "host": "<node-1-ip>:<port>"
