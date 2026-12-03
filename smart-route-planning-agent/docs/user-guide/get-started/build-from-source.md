@@ -29,13 +29,13 @@ This section shows how to build the Smart Route Planning Agent from source and r
         "api_endpoint": "/api/v1/traffic/current/ws?images=false",
         "api_hosts": [
             {
-                "host": "ws://<node-1-ip>:<port>"
+                "host": "<node-1-ip>:<port>"
             },
             {
-                "host": "ws://<node-2-ip>:<port>"
+                "host": "<node-2-ip>:<port>"
             },
             {
-                "host": "ws://<node-3-ip>:<port>"
+                "host": "<node-3-ip>:<port>"
             }
         ]
     }
